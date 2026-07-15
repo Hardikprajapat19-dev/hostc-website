@@ -1,0 +1,1738 @@
+/*==========================
+    COMMON
+===========================*/
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1140px;
+}
+
+/*==========================
+      HEADER
+===========================*/
+
+.header-section {
+    width: 100%;
+    background: #f8fff5;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo img {
+    height: 55px;
+}
+
+.navbar-nav .nav-link {
+    margin-left: 25px;
+    color: #000;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #03c343;
+}
+
+.nav-item .btn {
+    background: #03c343;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    margin-left: 60px;
+    display: inline-block;
+    transition: .3s;
+}
+
+.nav-item .btn:hover {
+    background: #000;
+    color: #fff;
+}
+
+/*==========================
+      BANNER
+===========================*/
+
+.banner-section {
+    width: 100%;
+    background: #f8fff5;
+    padding: 70px 0;
+    padding-top: 120px;
+}
+
+.banner-heading {
+    padding-top: 60px;
+    font-size: 18px;
+    color: #03c343;
+    font-weight: 600;
+}
+
+.banner-heading span {
+    background: #e6f9ec;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+.banner-heading-1 h1 {
+    font-size: 60px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.banner-heading-1 p {
+    font-size: 18px;
+    color: #415069;
+    margin-top: 20px;
+}
+
+.banner-btn {
+    margin-top: 40px;
+}
+
+.banner-btn-1,
+.banner-btn-2 {
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.banner-btn-1 {
+    background: #03c343;
+    color: #fff;
+    padding: 18px 35px;
+}
+
+.banner-btn-2 {
+    border: 1px solid #03c343;
+    color: #03c343;
+    padding: 18px 35px;
+    margin-left: 15px;
+}
+
+.banner-btn-1:hover,
+.banner-btn-2:hover {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+.banner-img-col {
+    position: relative;
+}
+
+.banner-bg-img img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: auto;
+    animation: rotateBg 20s linear infinite;
+}
+
+.banner-top-img {
+    position: absolute;
+    inset: 0;
+}
+
+.banner-top-img img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: auto;
+}
+
+@keyframes rotateBg {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*==========================
+        ABOUT
+===========================*/
+
+.About-section {
+    width: 100%;
+    padding: 80px 0;
+    scroll-margin-top: 90px;
+}
+
+.About-img-col {
+    position: relative;
+}
+
+.About-bg-img img {
+    width: 85%;
+    display: block;
+    margin: auto;
+    animation: rotateBg 20s linear infinite;
+}
+
+.About-top-img {
+    position: absolute;
+    inset: 0;
+}
+
+.About-top-img img {
+    width: 85%;
+    display: block;
+    margin: auto;
+}
+
+.About-heading {
+    color: #03c343;
+    font-size: 18px;
+    font-weight: 600;
+    padding-top: 60px;
+}
+
+.About-heading span {
+    background: #e6f9ec;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+.About-heading-1 h1 {
+    margin-top: 20px;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.About-heading-1 p {
+    font-size: 18px;
+    color: #415069;
+    margin-top: 20px;
+}
+
+.About-btn {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background: #03c343;
+    color: #fff;
+    padding: 18px 40px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.About-btn:hover {
+    background: #000;
+}
+
+/*==========================
+        SERVICES
+===========================*/
+
+.services-section {
+    width: 100%;
+    padding: 80px 0;
+    background: #f6f8fa;
+    scroll-margin-top: 90px;
+}
+
+.services-heading {
+    text-align: center;
+    color: #03c343;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.services-heading span {
+    background: #e6f9ec;
+    padding: 8px 18px;
+    border-radius: 5px;
+    border: 1px solid #cff4db;
+}
+
+.services-heading-1 h1 {
+    text-align: center;
+    font-size: 45px;
+    font-weight: 700;
+    margin-top: 20px;
+    color: #000;
+}
+
+.services-box {
+    background: #fff;
+    border: 1px solid #03c343;
+    border-radius: 10px;
+    min-height: 300px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: .4s;
+}
+
+.services-box:hover {
+    transform: translateY(-8px);
+}
+
+.services-box img {
+    width: 70px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.services-box h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    transition: .3s;
+}
+
+.services-box h1:hover {
+    color: #03c343;
+}
+
+.services-box p {
+    font-size: 16px;
+    color: #415069;
+    line-height: 28px;
+}
+
+/*==========================
+        BENEFITS
+===========================*/
+
+.Benefits-section {
+    width: 100%;
+    padding: 80px 0;
+    scroll-margin-top: 90px;
+}
+
+.banefits-heading {
+    color: #03c343;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.banefits-heading span {
+    background: #e6f9ec;
+    padding: 8px 18px;
+    border-radius: 5px;
+    border: 1px solid #cff4db;
+}
+
+.banefits-heading-1 h1 {
+    margin-top: 20px;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.banefits-heading-1 p {
+    font-size: 18px;
+    color: #415069;
+    line-height: 30px;
+}
+
+.menu {
+    margin-top: 18px;
+}
+
+.menu li {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+    color: #000;
+}
+
+.menu-icon i {
+    color: #03c343;
+}
+
+.Benefit-img-col {
+    position: relative;
+}
+
+.Benefit-bg-img img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: auto;
+    animation: rotateBg 20s linear infinite;
+}
+
+.Benefit-top-img {
+    position: absolute;
+    inset: 0;
+}
+
+.Benefit-top-img img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: auto;
+}
+
+/*==========================
+        GET SECTION
+===========================*/
+
+.Get-section {
+    width: 100%;
+    background: #03c343;
+    padding: 80px 0;
+    scroll-margin-top: 90px;
+}
+
+.Get-heading h1 {
+    color: #fff;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.Get-heading p {
+    color: rgba(255, 255, 255, .85);
+    font-size: 18px;
+    margin-top: 20px;
+    line-height: 30px;
+}
+
+.Get-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 18px 40px;
+    text-decoration: none;
+    background: #fff;
+    color: #000;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.Get-btn:hover {
+    background: #000;
+    color: #fff;
+}
+
+.Get-img-col {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.Get-bg-img img {
+    width: 100%;
+    display: block;
+    margin-top: -60px;
+    animation: rotateBg 20s linear infinite;
+}
+
+.Get-top-img {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+}
+
+.Get-top-img img {
+    width: 100%;
+    margin-top: -50px;
+    display: block;
+}
+
+/* Get section end */
+.footer-section {
+    width: 100%;
+    padding: 80px 0;
+}
+
+.footer-img-logo {
+    max-width: 180px;
+}
+
+.footer-logo-content {
+    font-size: 17px;
+    color: #415069;
+    margin-top: 20px;
+    line-height: 28px;
+}
+
+.footer-icon {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.footer-icon a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    text-decoration: none;
+    background: #e6f9ec;
+    color: #000;
+    transition: .3s;
+}
+
+.footer-icon a:hover {
+    background: #03c343;
+    color: #fff;
+}
+
+.footer-column-heading h4 {
+    font-weight: 700;
+}
+
+.footer-list ul {
+    padding-left: 0;
+}
+
+.footer-list li {
+    list-style: none;
+}
+
+.footer-list li a {
+    text-decoration: none;
+    color: #000;
+    display: inline-block;
+    margin-top: 15px;
+    transition: .3s;
+}
+
+.footer-list li a:hover {
+    color: #03c343;
+    transform: translateX(5px);
+}
+
+.footer-form {
+    position: relative;
+    margin-top: 25px;
+}
+
+.footer-form input {
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 8px;
+    background: #e6f9ec;
+    padding: 15px;
+}
+
+.footer-button {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    text-decoration: none;
+    background: #03c343;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.footer-button:hover {
+    background: #000;
+}
+
+.area-border {
+    border-top: 1px solid #dde1e9;
+    margin: 20px;
+}
+
+.payment-area {
+    width: 100%;
+    padding: 20px;
+}
+
+.payment-options {
+    text-align: end;
+}
+
+.payment-options a {
+    display: inline-block;
+    margin-left: 3px;
+    transition: all 0.4s;
+}
+
+.payment-options a :hover {
+    transition: all 0.4s;
+    transform: scale(0.9);
+
+}
+
+/* ===========================
+   Mobile (0px - 575px)
+=========================== */
+@media (max-width: 575.98px) {
+
+    .header-section {
+        padding: 10px 0;
+    }
+
+    .logo img {
+        height: 45px;
+    }
+
+    .navbar-toggler {
+        border: none;
+        box-shadow: none;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .nav-item .btn {
+        width: 100%;
+        margin: 15px 0 0;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .banner-section {
+        height: auto;
+        padding: 50px 0;
+    }
+
+    .banner-heading {
+        padding-top: 20px;
+        font-size: 14px;
+        text-align: center;
+        margin-top: 70px;
+
+    }
+
+    .banner-heading-1 {
+        text-align: center;
+    }
+
+    .banner-heading-1 h1 {
+        font-size: 38px;
+        line-height: 48px;
+    }
+
+    .banner-heading-1 p {
+        font-size: 16px;
+    }
+
+    .banner-heading-1 p br,
+    .banner-heading-1 h1 br {
+        display: none;
+    }
+
+    .banner-btn {
+        margin-top: 35px;
+        text-align: center;
+    }
+
+    .banner-btn-1,
+    .banner-btn-2 {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .banner-img-col {
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .banner-bg-img img {
+        width: 90%;
+        height: auto;
+        left: 0;
+        top: 0;
+    }
+
+    .banner-top-img {
+        left: 0;
+        top: 0;
+    }
+
+    .banner-top-img img {
+        width: 90%;
+    }
+
+    .About-section {
+        padding: 50px 0;
+    }
+
+    .About-img-col {
+        text-align: center;
+        margin-top: 50px;
+        margin-bottom: 0;
+    }
+
+    .About-bg-img img {
+        width: 90%;
+        left: 0;
+        margin-top: 0;
+    }
+
+    .About-top-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    .About-top-img img {
+        width: 90%;
+    }
+
+    .About-heading {
+        padding-top: 20px;
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .About-heading-1 {
+        text-align: center;
+    }
+
+    .About-heading-1 h1 {
+        font-size: 34px;
+        line-height: 45px;
+    }
+
+    .About-heading-1 h1 br,
+    .About-heading-1 p br {
+        display: none;
+    }
+
+    .About-heading-1 p {
+        font-size: 16px;
+    }
+
+    .About-btn {
+        width: 100%;
+        padding: 15px;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .services-section {
+        padding: 50px 0;
+        margin-top: 0;
+    }
+
+    .services-heading {
+        font-size: 15px;
+    }
+
+    .services-heading-1 h1 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+
+    .services-heading-1 h1 br,
+    .services-box p br {
+        display: none;
+    }
+
+    .services-box {
+        height: auto;
+        padding: 30px 20px;
+        margin-bottom: 20px;
+    }
+
+    .services-box img {
+        width: 65px;
+        margin: 0 auto 20px;
+        display: block;
+    }
+
+    .services-box h1 {
+        font-size: 20px;
+    }
+
+    .services-box p {
+        font-size: 16px;
+    }
+
+    .Benefits-section {
+        padding: 50px 0;
+    }
+
+    .banefits-heading {
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .banefits-heading-1 {
+        text-align: center;
+    }
+
+    .banefits-heading-1 h1 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+
+    .banefits-heading-1 p {
+        font-size: 16px;
+    }
+
+    .banefits-heading-1 p br {
+        display: none;
+    }
+
+    .menu li {
+        font-size: 16px;
+        margin-bottom: 15px;
+        align-items: flex-start;
+    }
+
+    .Benefit-img-col {
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .Benefit-bg-img img {
+        width: 90%;
+        height: auto;
+        left: 0;
+        top: 0;
+    }
+
+    .Benefit-top-img {
+        left: 0;
+        top: 0;
+    }
+
+    .Benefit-top-img img {
+        width: 90%;
+    }
+
+    .Get-section {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .Get-heading h1 {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .Get-heading p {
+        font-size: 16px;
+        line-height: 28px;
+    }
+
+    .Get-heading p br,
+    .Get-heading h1 br {
+        display: none;
+    }
+
+    .Get-btn {
+        padding: 15px 30px;
+        margin-top: 20px;
+    }
+
+    .Get-img-col {
+        max-width: 280px;
+        margin-top: 50px;
+    }
+
+    .Get-bg-img img {
+        margin-top: 0;
+    }
+
+    .Get-top-img {
+        width: 70%;
+    }
+
+    .Get-top-img img {
+        margin-top: -50px;
+    }
+
+    .footer-section {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .footer-img-logo {
+        width: 170px;
+    }
+
+    .footer-logo-content br {
+        display: none;
+    }
+
+    .footer-icon {
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    .footer-column-heading {
+        margin-top: 30px;
+    }
+
+    .footer-list ul {
+        padding-left: 0;
+    }
+
+    .footer-list ul li a {
+        margin-left: 0;
+        margin-top: 12px;
+    }
+
+    .footer-form {
+        position: relative;
+    }
+
+    .footer-form input {
+        width: 100%;
+        height: 55px;
+        padding: 0 15px;
+    }
+
+    .footer-button {
+        position: static;
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+        text-align: center;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .payment-area {
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .area-border {
+        margin: 0 0 20px;
+    }
+
+    .payment-area p {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .payment-options {
+        text-align: center;
+    }
+
+    .payment-options a {
+        margin: 5px;
+    }
+
+    .payment-options img {
+        width: 55px;
+    }
+
+}
+
+/* ===========================
+   Small Devices (576px - 767px)
+=========================== */
+@media (min-width:576px) and (max-width:767.98px) {
+
+    .logo img {
+        height: 48px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .nav-item .btn {
+        width: 100%;
+        margin: 15px 0 0;
+        font-size: 17px;
+    }
+
+    .banner-section {
+        height: auto;
+        padding: 60px 0;
+    }
+
+    .banner-heading {
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .banner-heading-1 {
+        text-align: center;
+    }
+
+    .banner-heading-1 h1 {
+        font-size: 46px;
+        line-height: 56px;
+    }
+
+    .banner-heading-1 p br,
+    .banner-heading-1 h1 br {
+        display: none;
+    }
+
+    .banner-btn {
+        text-align: center;
+    }
+
+    .banner-btn-1,
+    .banner-btn-2 {
+        display: inline-block;
+        margin: 10px;
+        padding: 15px 25px;
+    }
+
+    .banner-img-col {
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    .banner-bg-img img {
+        width: 85%;
+        height: auto;
+        left: 0;
+        top: 0;
+    }
+
+    .banner-top-img {
+        left: 0;
+        top: 0;
+    }
+
+    .banner-top-img img {
+        width: 85%;
+    }
+
+    .About-section {
+        padding: 60px 0;
+    }
+
+    .About-img-col {
+        text-align: center;
+        margin-top: 50px;
+        margin-bottom: 0;
+    }
+
+    .About-bg-img img {
+        width: 85%;
+        left: 0;
+        margin-top: 0;
+    }
+
+    .About-top-img {
+        top: 0;
+        left: 0;
+    }
+
+    .About-top-img img {
+        width: 85%;
+    }
+
+    .About-heading {
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .About-heading-1 {
+        text-align: center;
+    }
+
+    .About-heading-1 h1 {
+        font-size: 40px;
+    }
+
+    .About-heading-1 h1 br,
+    .About-heading-1 p br {
+        display: none;
+    }
+
+    .About-btn {
+        padding: 15px 35px;
+    }
+
+    .services-section {
+        padding: 60px 0;
+        margin-top: 0;
+    }
+
+    .services-heading-1 h1 {
+        font-size: 36px;
+    }
+
+    .services-heading-1 h1 br,
+    .services-box p br {
+        display: none;
+    }
+
+    .services-box {
+        height: auto;
+        padding: 30px 20px;
+        margin-bottom: 20px;
+    }
+
+    .services-box img {
+        width: 70px;
+        margin: 0 auto 20px;
+        display: block;
+    }
+
+    .Benefits-section {
+        padding: 60px 0;
+    }
+
+    .banefits-heading {
+        text-align: center;
+    }
+
+    .banefits-heading-1 {
+        text-align: center;
+    }
+
+    .banefits-heading-1 h1 {
+        font-size: 36px;
+    }
+
+    .banefits-heading-1 p br {
+        display: none;
+    }
+
+    .menu li {
+        font-size: 17px;
+    }
+
+    .Benefit-img-col {
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    .Benefit-bg-img img {
+        width: 85%;
+        height: auto;
+        left: 0;
+        top: 0;
+    }
+
+    .Benefit-top-img {
+        left: 0;
+        top: 0;
+    }
+
+    .Benefit-top-img img {
+        width: 85%;
+    }
+
+    .Get-section {
+        padding: 70px 0;
+        text-align: center;
+    }
+
+    .Get-heading h1 {
+        font-size: 35px;
+    }
+
+    .Get-heading p {
+        font-size: 17px;
+    }
+
+    .Get-heading p br,
+    .Get-heading h1 br {
+        display: none;
+    }
+
+    .Get-img-col {
+        max-width: 320px;
+        margin-top: 60px;
+    }
+
+    .Get-bg-img img {
+        margin-top: 0;
+    }
+
+    .Get-top-img img {
+        margin-top: 0;
+    }
+
+    .footer-section {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .footer-logo-content br {
+        display: none;
+    }
+
+    .footer-icon {
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    .footer-column-heading {
+        margin-top: 30px;
+    }
+
+    .footer-list ul {
+        padding-left: 0;
+    }
+
+    .footer-list ul li a {
+        margin-left: 0;
+    }
+
+    .footer-form {
+        position: relative;
+    }
+
+    .footer-form input {
+        width: 100%;
+        height: 55px;
+        padding: 0 15px;
+    }
+
+    .footer-button {
+        position: static;
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+        text-align: center;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .payment-area {
+        text-align: center;
+    }
+
+    .payment-area p {
+        margin-bottom: 20px;
+    }
+
+    .payment-options {
+        text-align: center;
+    }
+
+    .payment-options img {
+        width: 60px;
+    }
+
+}
+
+/* ===========================
+   Tablet (768px - 991px)
+=========================== */
+@media (min-width:768px) and (max-width:991.98px) {
+
+    .navbar-nav .nav-link {
+        margin-left: 15px;
+        font-size: 16px;
+    }
+
+    .nav-item .btn {
+        margin-left: 20px;
+        font-size: 16px;
+        padding: 10px 18px;
+    }
+
+    .banner-section {
+        height: auto;
+        padding: 70px 0;
+    }
+
+    .banner-heading {
+        padding-top: 50px;
+    }
+
+    .banner-heading-1 h1 {
+        font-size: 50px;
+        line-height: 60px;
+    }
+
+    .banner-heading-1 p br,
+    .banner-heading-1 h1 br {
+        display: none;
+    }
+
+    .banner-btn-1,
+    .banner-btn-2 {
+        padding: 15px 25px;
+        font-size: 18px;
+    }
+
+    .banner-img-col {
+        margin-top: 60px;
+        text-align: center;
+    }
+
+    .banner-bg-img img {
+        width: 80%;
+        height: auto;
+        left: 0;
+        top: 0;
+    }
+
+    .banner-top-img {
+        left: 0;
+        top: 0;
+    }
+
+    .banner-top-img img {
+        width: 80%;
+    }
+
+    .About-section {
+        padding: 70px 0;
+    }
+
+    .About-img-col {
+        text-align: center;
+        margin-top: 50px;
+        margin-bottom: 0;
+    }
+
+    .About-bg-img img {
+        width: 80%;
+        left: 0;
+    }
+
+    .About-top-img {
+        top: 0;
+        left: 0;
+    }
+
+    .About-top-img img {
+        width: 80%;
+    }
+
+    .About-heading {
+        padding-top: 20px;
+    }
+
+    .About-heading-1 h1 {
+        font-size: 45px;
+    }
+
+    .About-heading-1 h1 br,
+    .About-heading-1 p br {
+        display: none;
+    }
+
+    .services-section {
+        padding: 70px 0;
+    }
+
+    .services-heading-1 h1 {
+        font-size: 42px;
+    }
+
+    .services-box {
+        height: 100%;
+    }
+
+    .services-box img {
+        width: 70px;
+        display: block;
+        margin: 0 auto 20px;
+    }
+
+    .services-box h1 {
+        font-size: 24px;
+    }
+
+    .services-box p {
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .Benefits-section {
+        padding: 70px 0;
+    }
+
+    .banefits-heading-1 h1 {
+        font-size: 42px;
+    }
+
+    .banefits-heading-1 p br {
+        display: none;
+    }
+
+    .menu li {
+        font-size: 17px;
+    }
+
+    .Benefit-img-col {
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    .Benefit-bg-img img {
+        width: 80%;
+        height: auto;
+        left: 0;
+        top: 0;
+    }
+
+    .Benefit-top-img {
+        left: 0;
+        top: 0;
+    }
+
+    .Benefit-top-img img {
+        width: 80%;
+    }
+
+    .Get-section {
+        padding: 80px 0;
+    }
+
+    .Get-heading h1 {
+        font-size: 38px;
+    }
+
+    .Get-heading p br {
+        display: none;
+    }
+
+    .Get-img-col {
+        max-width: 360px;
+        margin-top: 30px;
+    }
+
+    .Get-bg-img img {
+        margin-top: -30px;
+    }
+
+    .Get-top-img img {
+        margin-top: -10px;
+    }
+
+    .footer-section {
+        padding: 70px 20px;
+    }
+
+    .footer-logo-content br {
+        display: none;
+    }
+
+    .footer-form {
+        position: relative;
+    }
+
+    .footer-form input {
+        width: 100%;
+        height: 55px;
+        padding: 0 15px;
+    }
+
+    .footer-button {
+        position: static;
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+        text-align: center;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .payment-area p {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .payment-options {
+        text-align: center;
+    }
+
+    .payment-options img {
+        width: 65px;
+    }
+
+}
+
+/* ===========================
+   Laptop (992px - 1199px)
+=========================== */
+@media (min-width:992px) and (max-width:1199.98px) {
+
+    .nav-item .btn {
+        margin-left: 40px;
+        font-size: 18px;
+    }
+
+    .banner-section {
+        height: auto;
+    }
+
+    .banner-heading-1 h1 {
+        font-size: 52px;
+    }
+
+    .banner-heading-1 p br {
+        display: none;
+    }
+
+    .banner-bg-img img {
+        width: 90%;
+        height: auto;
+        left: 20px;
+    }
+
+    .banner-top-img {
+        left: 20px;
+    }
+
+    .banner-top-img img {
+        width: 90%;
+    }
+
+    .About-section {
+        padding: 70px 0;
+    }
+
+    .About-heading-1 h1 {
+        font-size: 46px;
+    }
+
+    .About-heading-1 p br {
+        display: none;
+    }
+
+    .About-bg-img img {
+        width: 90%;
+        left: 10px;
+    }
+
+    .About-top-img {
+        left: 10px;
+    }
+
+    .About-top-img img {
+        width: 90%;
+    }
+
+    .services-section {
+        padding: 70px 30px;
+    }
+
+    .services-heading-1 h1 {
+        font-size: 38px;
+    }
+
+    .services-box {
+        height: 330px;
+    }
+
+    .services-box img {
+        width: 70px;
+        margin-left: 37%;
+    }
+
+    .services-box p br {
+        display: none;
+    }
+
+    .Benefits-section {
+        padding: 70px 30px;
+    }
+
+    .banefits-heading-1 h1 {
+        font-size: 36px;
+    }
+
+    .banefits-heading-1 p br {
+        display: none;
+    }
+
+    .Benefit-bg-img img {
+        width: 90%;
+        height: auto;
+        left: 20px;
+    }
+
+    .Benefit-top-img {
+        left: 20px;
+    }
+
+    .Benefit-top-img img {
+        width: 90%;
+    }
+
+    .Get-heading h1 {
+        font-size: 40px;
+    }
+
+    .Get-img-col {
+        max-width: 400px;
+    }
+
+    .Get-bg-img img {
+        margin-top: -60px;
+    }
+
+    .Get-top-img img {
+        margin-top: -35px;
+    }
+
+    .footer-form {
+        position: relative;
+    }
+
+    .footer-email {
+        width: 100%;
+        padding-right: 145px;
+    }
+
+    .footer-button {
+        position: absolute;
+        top: 6px;
+        right: 6px;
+        padding: 9px 22px;
+        white-space: nowrap;
+    }
+
+    .payment-options img {
+        width: 65px;
+    }
+
+}
+
+/* ===========================
+   Desktop (1200px - 1399px)
+=========================== */
+@media (min-width:1200px) and (max-width:1399.98px) {
+
+    .container {
+        max-width: 1140px;
+    }
+
+    .nav-item .btn {
+        margin-left: 70px;
+    }
+
+    .banner-section {
+        height: auto;
+    }
+
+    .banner-heading-1 h1 {
+        font-size: 60px;
+    }
+
+    .banner-bg-img img {
+        width: 100%;
+    }
+
+    .banner-top-img img {
+        width: 100%;
+    }
+
+    .About-heading-1 h1 {
+        font-size: 52px;
+    }
+
+    .About-bg-img img {
+        width: 90%;
+    }
+
+    .About-top-img img {
+        width: 90%;
+    }
+
+    .services-box {
+        height: 310px;
+    }
+
+    .services-box img {
+        margin-left: 39%;
+    }
+
+    .Benefit-bg-img img {
+        width: 100%;
+    }
+
+    .Benefit-top-img img {
+        width: 100%;
+    }
+
+    .footer-email {
+        padding-right: 155px;
+    }
+
+    .footer-button {
+        padding: 10px 28px;
+    }
+
+    .payment-options img {
+        width: 70px;
+    }
+
+}
+
+/* ===========================
+   Large Desktop (1400px+)
+=========================== */
+@media (min-width:1400px) {
+
+    .container {
+        max-width: 1320px;
+    }
+
+    .banner-section {
+        height: auto;
+    }
+
+    .About-section {
+        padding: 80px 0;
+    }
+
+    .services-box {
+        height: 300px;
+    }
+
+    .Benefits-section {
+        padding: 80px 0;
+    }
+
+    .Get-img-col {
+        max-width: 450px;
+    }
+
+    .footer-email {
+        padding-right: 165px;
+    }
+
+    .footer-button {
+        padding: 10px 35px;
+    }
+
+    F .payment-options img {
+        width: auto;
+    }
+
+}
